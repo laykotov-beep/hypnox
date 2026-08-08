@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-label="SaaSia features illustration">
+  <defs>
+    <linearGradient id="feature-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dcfce7"/>
+      <stop offset="100%" stop-color="#bbf7d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="620" rx="40" fill="url(#feature-bg)"/>
+  <rect x="78" y="92" width="804" height="436" rx="28" fill="#ffffff" opacity="0.85"/>
+  <rect x="128" y="150" width="220" height="140" rx="16" fill="#ecfdf5"/>
+  <rect x="370" y="150" width="220" height="140" rx="16" fill="#f0fdf4"/>
+  <rect x="612" y="150" width="220" height="140" rx="16" fill="#dcfce7"/>
+  <rect x="128" y="320" width="704" height="36" rx="12" fill="#d1fae5"/>
+  <rect x="128" y="380" width="540" height="28" rx="10" fill="#86efac"/>
+  <rect x="128" y="426" width="430" height="24" rx="10" fill="#bbf7d0"/>
+</svg>
